@@ -1,0 +1,5 @@
+# ignore base64 string file
+base64String.txt
+
+# ignore base64 result file
+/base64Result/
